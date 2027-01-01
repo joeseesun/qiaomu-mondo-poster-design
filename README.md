@@ -24,6 +24,12 @@
 
 ## ⚡ 3秒快速开始
 
+### 在线试跑（免安装与 API Key）
+
+[![在 Socialistic 在线试用 乔木 Mondo 海报设计](https://socialistic.ai/api/embed/qiaomu-mondo-poster-design-df18e4?lang=zh)](https://socialistic.ai/zh/skill/qiaomu-mondo-poster-design-df18e4?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=badge)
+
+不想本地装 Python 或配置 API Key？可以直接在浏览器里[输入一句话在线生成 Mondo 风格海报与社媒封面](https://socialistic.ai/zh/skill/qiaomu-mondo-poster-design-df18e4?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink)（支持上传图片做 Mondo 风格转换）。
+
 ### 安装（复制粘贴就行）
 
 ```bash
