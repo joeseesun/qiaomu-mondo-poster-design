@@ -14,6 +14,12 @@ English | [简体中文](README.md)
 🎨 **Versatile Formats** - Posters, book covers, social media graphics
 🖼️ **Smart Features** - AI optimization, comparison, image-to-image
 
+## Try Online (No Setup or API Key)
+
+[![Try Qiaomu Mondo Poster Design on Socialistic](https://socialistic.ai/api/embed/qiaomu-mondo-poster-design-df18e4?lang=en)](https://socialistic.ai/en/skill/qiaomu-mondo-poster-design-df18e4?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=badge)
+
+Want to try it right away without Python or an API key? You can [generate Mondo-style posters and covers online](https://socialistic.ai/en/skill/qiaomu-mondo-poster-design-df18e4?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink) in your browser (supports text prompts and image-to-image upload).
+
 ## Installation
 
 ```bash
